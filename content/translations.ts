@@ -70,10 +70,13 @@ export const translations = {
     cvPageEyebrow: "CV",
     cvExperienceHeading: "Erfarenhet",
     cvEducationHeading: "Utbildning",
+    cvMethodsHeading: "Metoder",
+    cvToolsHeading: "Verktyg",
     cvSkillsHeading: "Kompetenser",
     cvLanguagesHeading: "Språk",
     cvContactLink: "Kontakta mig",
     cvDownload: "Ladda ner CV (PDF)",
+    cvDownloadWord: "Ladda ner CV (Word)",
 
     // Case study
     caseTlDrLabel: "Sammanfattning",
@@ -164,10 +167,13 @@ export const translations = {
     cvPageEyebrow: "CV",
     cvExperienceHeading: "Experience",
     cvEducationHeading: "Education",
+    cvMethodsHeading: "Methods",
+    cvToolsHeading: "Tools",
     cvSkillsHeading: "Skills",
     cvLanguagesHeading: "Languages",
     cvContactLink: "Contact me",
     cvDownload: "Download CV (PDF)",
+    cvDownloadWord: "Download CV (Word)",
 
     // Case study
     caseTlDrLabel: "Summary",

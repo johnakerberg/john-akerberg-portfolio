@@ -193,6 +193,23 @@
   background-color: var(--color-accent);
 }
 
+.downloadSecondary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  padding-inline: var(--space-5);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-dark);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  transition: background-color var(--duration-fast) var(--ease-standard);
+}
+
+.downloadSecondary:hover {
+  background-color: rgba(127, 127, 127, 0.14);
+}
+
 /* Tighter rhythm on paper so the CV fits on as few pages as possible */
 @media print {
   .page {

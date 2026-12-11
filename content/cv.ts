@@ -20,8 +20,8 @@ export type CVLanguage = {
 
 export const cvContent = {
   summary: text(
-    "UX/Produktdesigner med fokus på välfärdsteknik och tillgänglighet. Under två LIA-perioder har jag designat för äldre användare och deras anhöriga, från en trygghetsapp som lanserades i App Store och Google Play till en plattform för kommunernas hemtjänst. Jag förankrar designval i research. När användarna är svåra att nå använder jag etablerade riktlinjer som WCAG och återkoppling via andra vägar. Med en bakgrund inom djuromsorg, handel och logistik är jag van att jobba nära människor och i verksamheter där saker måste fungera i praktiken.",
-    "UX/Product Designer focused on welfare technology and accessibility. Across two internships I've designed for older users and their families, from a safety app launched on the App Store and Google Play to a platform for municipal home care. I ground design decisions in research. When users are hard to reach, I rely on established guidelines like WCAG and indirect feedback. With a background in animal care, retail, and logistics, I'm used to working close to people in settings where things have to work in practice."
+    "UX-researcher och UX/produktdesigner från Göteborg med fokus på välfärdsteknik, tillgänglighet och tjänster för kommunala verksamheter. Jag planerar och genomför förstudier, kundintervjuer, behovsanalyser och användartester, och omsätter insikterna till beslutsunderlag, flödesbeskrivningar och konkreta designlösningar. Sedan 2019 arbetar jag dessutom med kunddialog, kundservice och försäljning, och jag har erfarenhet av marknadsföring, sociala medier och kundkontakter. Det gör att jag trivs i rollen där analys möter kund.",
+    "UX researcher and UX/product designer based in Gothenburg, focused on welfare technology, accessibility and services for municipal organizations. I plan and run pre-studies, customer interviews, needs analyses and usability tests, and turn the insights into decision support, flow descriptions and concrete design solutions. Since 2019 I have also worked in customer dialogue, customer service and sales, and I have experience in marketing, social media and customer contacts. That's why I thrive in roles where analysis meets the customer."
   ),
   experience: [
     {
@@ -30,16 +30,28 @@ export const cvContent = {
       timeline: text("Vår 2026", "Spring 2026"),
       bullets: [
         text(
-          "Designade om Bubblans gränssnitt och drev UX-arbetet för anhörigappen, med fokus på WCAG och seniordesign utan direkt användarkontakt.",
-          "Redesigned Bubblan's interface and led UX work on its companion app, focused on WCAG and senior-friendly design without direct user access."
+          "Drev en förstudie för Digital Care från planering till färdigt resultat enligt Design Thinking: definierade metod och omfattning, genomförde intervjuer och behovsanalyser med kommunala användare.",
+          "Drove a pre-study for Digital Care from planning to finished result using Design Thinking: defined method and scope, and conducted interviews and needs analyses with municipal users."
         ),
         text(
-          "Ledde en fullständig Design Thinking-process för Digital Care: intervjuer, en HTML-prototyp och användartester som mynnade ut i en kravspecifikation.",
-          "Ran a full Design Thinking process for Digital Care: interviews, an HTML prototype, and usability tests that resulted in a requirements specification."
+          "Analyserade och sammanställde insikterna i en kravspecifikation som blev beslutsunderlag för vidareutvecklingen, bland annat en ny översiktsdashboard för en kommuns enhetsflotta.",
+          "Analyzed and synthesized the insights into a requirements specification that became decision support for further development, including a new overview dashboard for a municipality's device fleet."
         ),
         text(
-          "Sidoarbete med produktdokumentation, kontaktdatabaser, nyhetsbrev och kommunikation.",
-          "Contributed to product documentation, contact databases, newsletters, and communication alongside core UX work."
+          "Gjorde om gränssnittet i Bubblan med fokus på tillgänglighet för seniora användare och ledde UX-arbetet för anhörigappen.",
+          "Redesigned the Bubblan interface with a focus on accessibility for senior users, and led UX work on the companion app."
+        ),
+        text(
+          "Visualiserade flöden och presenterade resultat för intressenter i Figma, FigJam och PowerPoint.",
+          "Visualized flows and presented results to stakeholders in Figma, FigJam and PowerPoint."
+        ),
+        text(
+          "Bidrog till underlaget som tog Sensapp in på Addas ramavtal \"Digital trygghetstjänst för ordinärt boende 2025\" (offentlig upphandling och försäljning av system till kommuner).",
+          "Contributed to the submission that brought Sensapp onto Adda's framework agreement \"Digital trygghetstjänst för ordinärt boende 2025\" (public procurement and sales of systems to municipalities)."
+        ),
+        text(
+          "Arbetade även med marknadsföring, sociala medier och kundkontakter.",
+          "Also worked with marketing, social media and customer contacts."
         ),
       ],
     },
@@ -49,29 +61,35 @@ export const cvContent = {
       timeline: text("2025", "2025"),
       bullets: [
         text(
-          "Tog appdesignen för IRIS trygghetsklocka och anhörigapp från lo-fi-wireframes till en lanserad app i App Store och Google Play.",
-          "Took the app design for the IRIS safety watch and companion app from lo-fi wireframes to a launched app in the App Store and Google Play."
+          "Tjänsteutveckling från idé till lansering: tog trygghetsklockan IRIS och anhörigappen från wireframes till lansering på App Store och Google Play.",
+          "Service development from idea to launch: took the IRIS safety watch and companion app from wireframes to launch on the App Store and Google Play."
         ),
         text(
-          "Byggde ett designsystem med komponentbibliotek och style guide, och omarbetade klockans gränssnitt från kinesiska till svenska.",
-          "Built a design system with a component library and style guide, and reworked the watch's interface from Chinese to Swedish."
+          "Genomförde användartester och pilottester på plats med äldre användare, och kartlade onboarding och användarflöden.",
+          "Ran usability tests and on-site pilot tests with older users, and mapped onboarding and user flows."
         ),
+        text("Byggde upp ett designsystem i Figma.", "Built a design system in Figma."),
         text(
-          "Tog fram onboardingflöden och fysiska manualer, och deltog i pilottester med seniorer i Vingåker.",
-          "Produced onboarding flows and physical manuals, and took part in pilot tests with seniors in Vingåker."
+          "Arbetade även med marknadsföring, sociala medier och kundkontakter.",
+          "Also worked with marketing, social media and customer contacts."
         ),
       ],
     },
     {
-      role: text("Butiksmedarbetare", "Retail Sales Associate"),
+      role: text(
+        "Butiksmedarbetare – kunddialog, kundservice och försäljning",
+        "Retail Sales Associate – customer dialogue, customer service and sales"
+      ),
       org: "Circle K, Munkebäck / Mölnlycke / Uppsala",
       timeline: text("Periodvis, 2019–pågående", "Periodically, 2019–present"),
       bullets: [
+        text("Daglig kunddialog och kundservice sedan 2019.", "Daily customer dialogue and customer service since 2019."),
+        text("Försäljning och merförsäljning i kundmötet.", "Sales and upselling in customer interactions."),
         text(
-          "Kundservice, kassaarbete, påfyllning av varor samt öppning/stängning av butik.",
-          "Customer service, cashier duties, stock replenishment, and store opening/closing."
+          "Öppning och stängning av butik, kassaansvar och påfyllning.",
+          "Store opening and closing, cash register responsibility and restocking."
         ),
-        text("Utbildade nyanställda.", "Trained new employees."),
+        text("Introducerade och lärde upp nya medarbetare.", "Onboarded and trained new colleagues."),
       ],
     },
     {
@@ -80,8 +98,8 @@ export const cvContent = {
       timeline: text("Hösten 2022–våren 2023", "Autumn 2022–spring 2023"),
       bullets: [
         text(
-          "Höll i grupp- och privatträning för barn i åldrarna 6–13.",
-          "Ran group and private training for children aged 6–13."
+          "Ledde gruppträningar och privatlektioner för barn 6–13 år, med vana att leda grupper och förklara tydligt.",
+          "Led group sessions and private lessons for children aged 6–13, used to leading groups and explaining things clearly."
         ),
       ],
     },
@@ -102,13 +120,10 @@ export const cvContent = {
       timeline: text("Periodvis 2014–2021, sommaren 2026", "Periodically 2014–2021, summer 2026"),
       bullets: [
         text(
-          "Daglig omvårdnad, hälsokontroller och dokumentation för försöksdjur.",
-          "Daily care, health checks, and documentation for laboratory animals."
+          "Ansvar för daglig skötsel, hälsokontroller och dokumentation enligt strikta rutiner.",
+          "Responsible for daily care, health checks and documentation according to strict procedures."
         ),
-        text(
-          "Introducerade ny personal och forskare till rutiner och säkerhetsstandarder.",
-          "Introduced new staff and researchers to procedures and safety standards."
-        ),
+        text("Utbildade personal i rutiner och säkerhet.", "Trained staff in procedures and safety."),
       ],
     },
   ] satisfies CVEntry[],
@@ -137,10 +152,32 @@ export const cvContent = {
       bullets: [],
     },
   ] satisfies CVEntry[],
+  methods: [
+    text("Förstudier och behovsanalyser", "Pre-studies and needs analysis"),
+    text("Kundintervjuer och användarintervjuer", "Customer interviews and user interviews"),
+    text("Fältstudier och observationer", "Field studies and observation"),
+    text("Användartester och pilottester", "Usability testing and pilot testing"),
+    text("Kvalitativ och kvantitativ analys", "Qualitative and quantitative analysis"),
+    text("Flödesbeskrivningar och kundresor", "Flow descriptions and customer journeys"),
+    text("Beslutsunderlag och presentationer", "Decision support and presentations"),
+    text("Design Thinking", "Design Thinking"),
+  ],
+  tools: [
+    text("Figma", "Figma"),
+    text("FigJam", "FigJam"),
+    text("Framer", "Framer"),
+    text("PowerPoint", "PowerPoint"),
+    text("Photoshop", "Photoshop"),
+    text("HTML", "HTML"),
+    text("CSS", "CSS"),
+    text(
+      "JavaScript/TypeScript (AI-assisterad prototyping med Claude)",
+      "JavaScript/TypeScript (AI-assisted prototyping with Claude)"
+    ),
+  ],
   skills: [
-    text("UX/UI-design (Figma, FigJam, Framer)", "UX/UI design (Figma, FigJam, Framer)"),
-    text("Prototyping (HTML, CSS)", "Prototyping (HTML, CSS)"),
-    text("AI-assisterad prototyping med JavaScript och TypeScript (Claude)", "AI-assisted prototyping with JavaScript and TypeScript (Claude)"),
+    text("UX/UI-design", "UX/UI design"),
+    text("Prototyping", "Prototyping"),
     text("Användarresearch & användartester", "User research & usability testing"),
     text("Problemlösning", "Problem solving"),
     text("Samarbete i team", "Team collaboration"),

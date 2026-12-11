@@ -56,6 +56,7 @@ export const aboutContent = {
     "Figma",
     "FigJam",
     "Framer",
+    "PowerPoint",
     "HTML",
     "CSS",
     "JavaScript",

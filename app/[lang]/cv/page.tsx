@@ -71,6 +71,13 @@ export default async function CVPage({
           >
             <span aria-hidden="true">↓</span> {t.cvDownload}
           </a>
+          <a
+            href={localePath(lang, "/cv/word")}
+            download={`john-akerberg-cv-${lang}.docx`}
+            className={styles.downloadSecondary}
+          >
+            <span aria-hidden="true">↓</span> {t.cvDownloadWord}
+          </a>
           <CopyEmailButton
             email={contact.email}
             label={t.contactCopyEmail}
@@ -131,6 +138,30 @@ export default async function CVPage({
             ))}
           </ul>
         </section>
+
+        <div className={styles.columns}>
+          <section className={styles.section} aria-labelledby="cv-methods">
+            <h2 id="cv-methods" className={styles.sectionHeading}>
+              {t.cvMethodsHeading}
+            </h2>
+            <ul className={styles.tagList}>
+              {cvContent.methods.map((method, index) => (
+                <li key={index}>{method[lang]}</li>
+              ))}
+            </ul>
+          </section>
+
+          <section className={styles.section} aria-labelledby="cv-tools">
+            <h2 id="cv-tools" className={styles.sectionHeading}>
+              {t.cvToolsHeading}
+            </h2>
+            <ul className={styles.tagList}>
+              {cvContent.tools.map((tool, index) => (
+                <li key={index}>{tool[lang]}</li>
+              ))}
+            </ul>
+          </section>
+        </div>
 
         <div className={styles.columns}>
           <section className={styles.section} aria-labelledby="cv-skills">
