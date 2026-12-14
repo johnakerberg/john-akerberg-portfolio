@@ -77,6 +77,7 @@ export const translations = {
     cvContactLink: "Kontakta mig",
     cvDownload: "Ladda ner CV (PDF)",
     cvDownloadWord: "Ladda ner CV (Word)",
+    cvPortfolio: "Mina projekt och case finns i min portfolio:",
 
     // Case study
     caseTlDrLabel: "Sammanfattning",
@@ -174,6 +175,7 @@ export const translations = {
     cvContactLink: "Contact me",
     cvDownload: "Download CV (PDF)",
     cvDownloadWord: "Download CV (Word)",
+    cvPortfolio: "My projects and case studies are in my portfolio:",
 
     // Case study
     caseTlDrLabel: "Summary",

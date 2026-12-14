@@ -86,6 +86,11 @@ export default async function CVPage({
         </div>
 
         <p className={styles.summary}>{cvContent.summary[lang]}</p>
+        {/* Only useful away from the site, so it shows in the PDF but not on screen */}
+        <p className={styles.portfolio}>
+          {t.cvPortfolio}{" "}
+          <a href={`${siteConfig.url}/${lang}`}>{new URL(siteConfig.url).host}</a>
+        </p>
 
         <section className={styles.section} aria-labelledby="cv-experience">
           <h2 id="cv-experience" className={styles.sectionHeading}>

@@ -11,7 +11,7 @@ import {
 } from "docx";
 import { locales, isLocale, type Locale } from "@/lib/i18n";
 import { translations } from "@/content/translations";
-import { person, contact } from "@/content/site";
+import { person, contact, siteConfig } from "@/content/site";
 import { cvContent, type CVEntry, type LocalizedText } from "@/content/cv";
 
 /**
@@ -127,6 +127,18 @@ function buildDocument(lang: Locale) {
           }),
           new Paragraph({
             children: [new TextRun({ text: cvContent.summary[lang], color: TEXT })],
+          }),
+          new Paragraph({
+            spacing: { before: 120 },
+            children: [
+              new TextRun({ text: `${t.cvPortfolio} `, color: TEXT }),
+              new ExternalHyperlink({
+                link: `${siteConfig.url}/${lang}`,
+                children: [
+                  new TextRun({ text: new URL(siteConfig.url).host, bold: true, color: TEXT }),
+                ],
+              }),
+            ],
           }),
 
           sectionHeading(t.cvExperienceHeading),
